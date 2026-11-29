@@ -20,8 +20,13 @@
 
 ## Open
 
-- What is causing the fog to spread, where the first unusual incursions occur, and how sentient creatures figure into the story.
+- How the city governs itself, which factions and institutions have power, and where their responsibilities overlap.
+- Where the first unusual incursions occur and how sentient creatures figure into the story.
 - How much of the protagonist’s identity and past are authored, what the player can customize, and whether school training is fixed or chosen. The earlier character-creation approach is under reconsideration.
 - Where the guided sequence hands off to free roam, which systems the first case introduces, and whether access to any core activities needs to follow that handoff.
 - Which stats exist, which actions and activities improve them, and how quickly they grow.
 - How concurrent objectives and choices affect later jobs.
+
+## Deferred
+
+- Establishing the cause of the spreading nighttime fog.

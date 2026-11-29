@@ -2,7 +2,7 @@
 
 ## Confirmed
 
-- **Setting and tone.** Build an original, relatively simple modern setting with selective inspiration from *The Witcher*, especially how creatures live and how people respond to them. Give the cast a wide range of backgrounds and personalities, with room for ordinary life, humor, and horror. Characters can have an edge that fits their role and surroundings. Draw selectively on *Silent Hill* for nighttime fog and limited street lighting.
+- **Setting and tone.** Build an original, relatively simple modern setting with selective inspiration from *The Witcher*, especially how creatures live and how people respond to them. Creatures and the supernatural are an accepted part of the world. Give the cast a wide range of backgrounds and personalities, with room for ordinary life, humor, and horror. Characters can have an edge that fits their role and surroundings. Draw selectively on *Silent Hill* for nighttime fog and limited street lighting.
 - **City layout.** Start from a fixed map shaped by past urban expansion. A dense, well-lit city center transitions into less populated, darker areas farther out. Let the actual terrain and districts give the transition its shape. Fog is generally heavier toward the edges, varying with the local terrain.
 - **Creatures and the city.** People think and talk about dangerous or markedly alien creatures as wildlife. More urbanized areas have fewer encounters, especially with large creatures. Smaller wildlife is more plausible near the edge of town, and large creatures are more likely in their outer habitats. A large creature in the city center is a major incident. Past development displaced creatures from their habitats. The fog offers cover for creatures that venture into built-up areas. They act on their usual instincts or motives.
 - **Sandbox.** The player explores a modern open world in single-player. *GTA Online* is a reference for the freedom to choose what to do and when.
@@ -15,12 +15,13 @@
 ## Provisional
 
 - **Map geography.** A river and port on one side of the city, forest on the opposite side, and swamps south of the forest where they meet coastal lowlands. Rural country lies to the north. The exact river route and northern terrain are open.
+- **City power and gangs.** Local government holds significant power but faces pressure from two rival gangs based in the city center. Most major areas have at least one gang, with the forest as a possible exception. Gang activity is strong, and many gangs look for ways to exploit creatures and the supernatural to gain power.
 - **Main story premise.** Night fog is reaching farther into the city than it used to. The fog has an underlying cause to establish, and the resulting creature encounters could drive the story.
 - **Sentient creatures.** Some dangerous sentient creatures may see humans as pests destroying their home. They may use the fog to act on existing grievances and seek revenge.
 
 ## Open
 
-- How the city governs itself, which factions and institutions have power, and where their responsibilities overlap.
+- How district gangs relate to the two downtown rivals, where local government has room to act, and how gangs exploit the supernatural.
 - Where the first unusual incursions occur and how sentient creatures figure into the story.
 - How much of the protagonist’s identity and past are authored, what the player can customize, and whether school training is fixed or chosen. The earlier character-creation approach is under reconsideration.
 - Where the guided sequence hands off to free roam, which systems the first case introduces, and whether access to any core activities needs to follow that handoff.

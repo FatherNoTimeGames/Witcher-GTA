@@ -2,7 +2,8 @@
 
 ## Confirmed
 
-- **Setting and tone.** Take selective inspiration from *The Witcher*, especially how creatures live and how people respond to them. Dangerous or markedly alien creatures coexist with people while remaining outside ordinary society. The setting should leave room for everyday life and a broader emotional range alongside horror.
+- **Setting and tone.** Build an original, relatively simple modern setting with selective inspiration from *The Witcher*, especially how creatures live and how people respond to them. Ordinary life and a broad emotional range have room alongside horror.
+- **Creatures and the city.** People think and talk about dangerous or markedly alien creatures as wildlife. Encounters in developed parts of the city are uncommon and stand out. As the city expands, development pushes creatures out of their habitats. They coexist with people at a distance.
 - **Sandbox.** The player explores a modern open world in single-player. *GTA Online* is a reference for the freedom to choose what to do and when.
 - **Protagonist and story.** The game follows one central playable protagonist and one main story, using *The Witcher 3* as a structural reference. Main-story missions often introduce mechanics through their objectives, so players can learn systems in context and use them in free roam.
 - **Opening.** The first main-story mission has a short guided sequence and serves as a broad tutorial. The city and its core activities open up quickly so players can use the map to decide what to do next. Map icons indicate jobs, stores, businesses, and property available for purchase.
@@ -12,6 +13,7 @@
 
 ## Open
 
+- What landscape the city is expanding into and where development most often brings people and creatures into contact.
 - How much of the protagonist’s identity and past are authored, what the player can customize, and whether school training is fixed or chosen. The earlier character-creation approach is under reconsideration.
 - Where the guided sequence hands off to free roam, which systems the first case introduces, and whether access to any core activities needs to follow that handoff.
 - Which stats exist, which actions and activities improve them, and how quickly they grow.

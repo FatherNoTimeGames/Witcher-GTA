@@ -12,13 +12,14 @@
 - **Stat growth.** Relevant actions during regular play and dedicated city training activities can both raise the same character stats. This gives players a way to improve through their usual playstyle and a way to practice a particular stat deliberately.
 - **Missions.** Mission decisions can branch. Compatible paths and objectives can overlap, preserving the player’s freedom to pursue several interests.
 - **Gang dealings.** What happens when a gang refuses a request depends on the situation and the groups involved.
+- **Daywalkers in vampire society.** Daywalkers are few in number, familiar to vampires, and integral to maintaining their place in the city. They can hide in plain sight and work during the day as public faces, spies, servants, and stewards of the human population.
 
 ## Provisional
 
 - **Map geography.** A river and port on one side of the city, forest on the opposite side, and swamps south of the forest where they meet coastal lowlands. Rural country lies to the north. The exact river route and northern terrain are open.
 - **City power and gangs.** Local government holds significant power but faces pressure from two rival gangs based in the city center. Most major areas have at least one gang, with the forest as a possible exception. Gang activity is strong, and many gangs look for ways to exploit creatures and the supernatural to gain power.
-- **Vampire family.** A small family draws influence from its relationships in the city. It may be the city's only organized vampire gang. Its daywalkers can hide in plain sight and are an established exception among vampires. Only a select few are active at any given time. Most vampires regard them as abnormal and question whether they count as true vampires.
-- **Daywalker origin.** A newly turned vampire becomes a daywalker by consuming blood from a finite supply. The blood comes from a rare creature whose nature is the opposite of a vampire's. The family may tell other vampires that daywalking is an innate trait to conceal how it makes them and what limits their number.
+- **Vampire family.** A small family draws influence from its relationships in the city. It may be the city's only organized vampire gang. Most vampires may regard daywalkers as abnormal and question whether they count as true vampires, even as vampire society relies on their work.
+- **Daywalker origin.** A newly turned vampire becomes a daywalker by consuming blood from a rare creature whose nature is the opposite of a vampire's. The family guards a living population, has gathered as many specimens as it could find, and tries to breed them in captivity. They reproduce infrequently. The creature is small enough that creating one daywalker generally costs one creature's life. The family may use an inherited-trait story to conceal the process and protect the source.
 - **Daywalker feeding.** Daywalkers depend on humans for sustained nourishment. The family has a stake in protecting human life, and its more cynical members or leaders may see people as a resource. Feeding on other creatures can grant temporary abilities at a cost. Werewolf blood could boost strength and speed before a period of weakness and longer recovery. Long-term consequences are part of the concept, with their exact form open.
 - **Main story premise.** Night fog is reaching farther into the city than it used to. The fog has an underlying cause to establish, and the resulting creature encounters could drive the story.
 - **Sentient creatures.** Some dangerous sentient creatures may see humans as pests destroying their home. They may use the fog to act on existing grievances and seek revenge.
@@ -26,7 +27,7 @@
 ## Open
 
 - How district gangs relate to the two downtown rivals, where local government has room to act, and how gangs exploit the supernatural.
-- What creature supplies the blood used to make daywalkers, why the supply is finite, who controls it, and who knows the truth. The family's ties to the downtown rivals and the protagonist's relationship to it are open, along with the details of creature feeding and recovery.
+- What creature supplies the blood used to make daywalkers, what it understands about captivity, and who knows the truth about their creation. The family's ties to the downtown rivals and the protagonist's relationship to it are open, along with the details of creature feeding and recovery.
 - Where the first unusual incursions occur and how sentient creatures figure into the story.
 - How much of the protagonist’s identity and past are authored, what the player can customize, and whether school training is fixed or chosen. The earlier character-creation approach is under reconsideration.
 - Where the guided sequence hands off to free roam, which systems the first case introduces, and whether access to any core activities needs to follow that handoff.

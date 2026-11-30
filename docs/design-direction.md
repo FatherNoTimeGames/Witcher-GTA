@@ -10,6 +10,7 @@
 - **The Steward.** Only daywalkers can be Stewards. The protagonist is an already trained daywalker newly appointed as a Steward. They take on work for the vampire family with discretion over how to do it. Stewards blend into human society and are specially trained to understand and deal with the supernatural. Their mandate is to keep humans safe, which protects the family's food source. Admirers and some envious vampires reduce the job to monster hunting. Vampires hostile to the family may dismiss Stewards as its thugs, dogs, or servants.
 - **Opening.** The [opening mission](opening.md) uses a short, guided delivery to introduce ordinary city work and a surprise supernatural encounter before handing off to free roam. The city and its core activities open up quickly so players can use the map to decide what to do next. Map icons indicate jobs, stores, businesses, and property available for purchase.
 - **Human and rat feeding.** Human blood consistently tastes good and reliably satisfies hunger. A rat provides less sustenance and may make a vampire sick immediately or later. Other vampires frown on feeding on rats. The [opening mission](opening.md) introduces the two sources through a required choice.
+- **Hunger and nourishment.** As fullness falls far enough, hunger imposes progressively stronger penalties to movement speed, strength, maximum health, and all regeneration rates. Severe hunger is debilitating. Being well fed improves those same attributes and recovery rates.
 - **Time and sleep.** The general purpose of sleeping is to advance time, which is its sole effect outside the opening story objective. Players choose when to sleep and can stay out all night. The [opening mission](opening.md) introduces sleep with a one-time story objective after the first feeding. Completing it triggers the next story call.
 - **Tutorials.** Explain shared rules once for related activities. Use recognizable map icons to help players find activities and short instructions at the point of play to explain each minigame's controls and objective.
 - **Stat growth.** Relevant actions during regular play and dedicated city training activities can both raise the same character stats. This gives players a way to improve through their usual playstyle and a way to practice a particular stat deliberately.
@@ -23,6 +24,7 @@
 
 ## Provisional
 
+- **Fullness bands.** Use a broad satiated range of roughly 30%–80% fullness as a starting point. The proposed curve uses ordinary stats through that range, progressively worse hunger effects below it, and well-fed bonuses above it.
 - **Map geography.** A river and port on one side of the city, forest on the opposite side, and swamps south of the forest where they meet coastal lowlands. Rural country lies to the north. The exact river route and northern terrain are open.
 - **City power and gangs.** Local government holds significant power but faces pressure from two rival gangs based in the city center. Most major areas have at least one gang, with the forest as a possible exception. Gang activity is strong, and many gangs look for ways to exploit creatures and the supernatural to gain power.
 - **Vampire family.** A small family draws influence from its relationships in the city. It may be the city's only organized vampire gang. Most vampires may regard daywalkers as abnormal and question whether they count as true vampires, even as vampire society relies on their work.
@@ -40,7 +42,7 @@
 - The family's ties to the downtown rivals and the details of creature feeding and recovery.
 - Where the first unusual incursions occur and how sentient creatures figure into the story.
 - The Steward's personal motives, history with the family, and standing within it. How much of their past is authored, what the player can customize, and whether school training is fixed or chosen are open. The earlier character-creation approach is under reconsideration.
-- How hunger and rat-related illness work outside the first feeding scene, including when illness can set in and what it does.
+- How quickly fullness falls, how much each source restores, the exact thresholds and magnitudes of modifiers, and how rat-related illness works.
 - The opening payouts, rent deadline, and presentation details. See the [opening mission's open questions](opening.md#open).
 - Which stats exist, which actions and activities improve them, and how quickly they grow.
 - How concurrent objectives and choices affect later jobs.

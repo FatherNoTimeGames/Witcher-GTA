@@ -8,7 +8,7 @@
 - **Sandbox.** The player explores a modern open world in single-player. *GTA Online* is a reference for the freedom to choose what to do and when.
 - **Protagonist and story.** The game follows one central playable protagonist and one main story, using *The Witcher 3* as a structural reference. Main-story missions often introduce mechanics through their objectives, so players can learn systems in context and use them in free roam.
 - **The Steward.** Only daywalkers can be Stewards. The protagonist is an already trained daywalker newly appointed as a Steward. They take on work for the vampire family with discretion over how to do it. Stewards blend into human society and are specially trained to understand and deal with the supernatural. Their mandate is to keep humans safe, which protects the family's food source. Admirers and some envious vampires reduce the job to monster hunting. Vampires hostile to the family may dismiss Stewards as its thugs, dogs, or servants.
-- **Opening.** The first main-story mission starts as a seemingly mundane assignment and develops into a supernatural case. It has a short guided sequence and serves as a broad tutorial, using one job to introduce ordinary city systems and the Steward's supernatural work. The city and its core activities open up quickly so players can use the map to decide what to do next. Map icons indicate jobs, stores, businesses, and property available for purchase.
+- **Opening.** The [opening mission](opening.md) uses a short, guided delivery to introduce ordinary city work and a surprise supernatural encounter before handing off to free roam. The city and its core activities open up quickly so players can use the map to decide what to do next. Map icons indicate jobs, stores, businesses, and property available for purchase.
 - **Tutorials.** Explain shared rules once for related activities. Use recognizable map icons to help players find activities and short instructions at the point of play to explain each minigame's controls and objective.
 - **Stat growth.** Relevant actions during regular play and dedicated city training activities can both raise the same character stats. This gives players a way to improve through their usual playstyle and a way to practice a particular stat deliberately.
 - **Missions.** Mission decisions can branch. Compatible paths and objectives can overlap, preserving the player’s freedom to pursue several interests.
@@ -38,7 +38,7 @@
 - The family's ties to the downtown rivals and the details of creature feeding and recovery.
 - Where the first unusual incursions occur and how sentient creatures figure into the story.
 - The Steward's personal motives, history with the family, and standing within it. How much of their past is authored, what the player can customize, and whether school training is fixed or chosen are open. The earlier character-creation approach is under reconsideration.
-- Where the guided sequence hands off to free roam, which systems the first case introduces, and whether access to any core activities needs to follow that handoff.
+- How the opening's economy and first-night feeding work. See the [opening mission's open questions](opening.md#open).
 - Which stats exist, which actions and activities improve them, and how quickly they grow.
 - How concurrent objectives and choices affect later jobs.
 

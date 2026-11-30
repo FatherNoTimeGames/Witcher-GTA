@@ -25,6 +25,7 @@
 ## Provisional
 
 - **Fullness bands.** Use a broad satiated range of roughly 30%–70% fullness as a starting point. The proposed curve uses ordinary stats through that range, progressively worse hunger effects below it, and well-fed bonuses above it.
+- **Hunger pacing playtest.** Can exertion and regeneration make demanding outings cost more fullness while ordinary play stays comfortably in step with the day/night cycle? Compare elapsed time alone with elapsed time plus exertion and regeneration costs. Play an ordinary daytime route of a delivery, an errand, and free roam, then a hunt-heavy route with exertion and recovery. Repeat each route with matched starting fullness, time of day, and clock speed across the two versions. Track the time of day when players leave the satiated range and choose to feed, and whether they interrupt jobs. Keep the added costs if the hunt can bring on hunger earlier and ordinary play usually reaches a natural stopping point near dusk with few interruptions. Use the observed pace of ordinary play to tune the day/night cycle and hunger together.
 - **Map geography.** A river and port on one side of the city, forest on the opposite side, and swamps south of the forest where they meet coastal lowlands. Rural country lies to the north. The exact river route and northern terrain are open.
 - **City power and gangs.** Local government holds significant power but faces pressure from two rival gangs based in the city center. Most major areas have at least one gang, with the forest as a possible exception. Gang activity is strong, and many gangs look for ways to exploit creatures and the supernatural to gain power.
 - **Vampire family.** A small family draws influence from its relationships in the city. It may be the city's only organized vampire gang. Most vampires may regard daywalkers as abnormal and question whether they count as true vampires, even as vampire society relies on their work.
@@ -42,7 +43,7 @@
 - The family's ties to the downtown rivals and the details of creature feeding and recovery.
 - Where the first unusual incursions occur and how sentient creatures figure into the story.
 - The Steward's personal motives, history with the family, and standing within it. How much of their past is authored, what the player can customize, and whether school training is fixed or chosen are open. The earlier character-creation approach is under reconsideration.
-- How quickly fullness falls, how much each source restores, the exact thresholds and magnitudes of modifiers, and how rat-related illness works.
+- Which actions count as exertion or regeneration for the hunger test, how quickly fullness falls, how much each source restores, the exact thresholds and magnitudes of modifiers, and how rat-related illness works.
 - The opening payouts, rent deadline, and presentation details. See the [opening mission's open questions](opening.md#open).
 - Which stats exist, which actions and activities improve them, and how quickly they grow.
 - How concurrent objectives and choices affect later jobs.

@@ -14,8 +14,8 @@
 - **Gang dealings.** What happens when a gang refuses a request depends on the situation and the groups involved.
 - **Daywalkers in vampire society.** Daywalkers are few in number, familiar to vampires, and integral to maintaining their place in the city. They can hide in plain sight and work during the day as public faces, spies, servants, and stewards of the human population.
 - **Daywalker secrecy.** The creatures whose blood makes daywalkers can converse with the family. This is part of why the family keeps the process secret. Vampires vary as widely in personality and motives as humans. Some would object to the treatment of the creatures on moral grounds. Others reject or deny vampire society's need for daywalkers.
-- **Thrall rules.** A human becomes a thrall when a vampire feeds on them directly and leaves them alive and human. Vampires, including daywalkers, can also be put under a thrall. The effect makes the subject single-minded and changes what they sincerely believe. If the imposed belief changes, the subject takes their current belief to be what they have always believed.
-- **The family's use of thralls.** Single-mindedness can draw attention, so the family reserves the thrall for daywalkers and other vampires in roles with simple duties.
+- **Thrall rules.** Use the Blood Bond initiation from *Vampire: The Masquerade* 5e. A human, vampire, or daywalker becomes bound to a particular vampire by drinking blood directly from that vampire on three separate nights. In this setting, the bond makes the subject single-minded and changes what they sincerely believe. If the imposed belief changes, the subject takes their current belief to be what they have always believed.
+- **The family's use of thralls.** The family explicitly prohibits most vampires under its authority from creating Blood Bonds. It reserves its own use for daywalkers and other vampires in roles with simple duties, since single-mindedness can draw attention.
 
 ## Provisional
 
@@ -31,7 +31,8 @@
 ## Open
 
 - How district gangs relate to the two downtown rivals, where local government has room to act, and how gangs exploit the supernatural.
-- How vampires become thralls, who can change an imposed belief, and how the family handles routine feeding given what happens to humans who survive a direct feeding. The effect on memory and what happens if a daywalker tries to leave are open. The source creature's identity and who knows how daywalkers are made remain open.
+- Who can create a Blood Bond with the family's approval, what follows an unauthorized bond, and who can change an imposed belief. Bond duration, its effect on memory, and what happens if a daywalker tries to leave remain open.
+- The source creature's identity, who knows how daywalkers are made, and how the family handles routine feeding.
 - The family's ties to the downtown rivals, the protagonist's relationship to it, and the details of creature feeding and recovery.
 - Where the first unusual incursions occur and how sentient creatures figure into the story.
 - How much of the protagonist’s identity and past are authored, what the player can customize, and whether school training is fixed or chosen. The earlier character-creation approach is under reconsideration.

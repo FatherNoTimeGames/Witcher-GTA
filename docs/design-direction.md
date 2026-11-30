@@ -16,6 +16,7 @@
 - **Tutorials.** Explain shared rules once for related activities. Use recognizable map icons to help players find activities and short instructions at the point of play to explain each minigame's controls and objective.
 - **Stat growth.** Relevant actions during regular play and dedicated city training activities can both raise the same character stats. This gives players a way to improve through their usual playstyle and a way to practice a particular stat deliberately.
 - **Missions.** Mission decisions can branch. Compatible paths and objectives can overlap, preserving the player’s freedom to pursue several interests.
+- **Bat form.** The Steward can transform to scout, enter places, and get away reliably once they have room to change. The startup animation leaves the Steward exposed, making transformation difficult when surrounded or under pressure from an active opponent. Gunfire remains a threat in flight.
 - **Gang dealings.** What happens when a gang refuses a request depends on the situation and the groups involved.
 - **Daywalkers in vampire society.** Daywalkers are few in number, familiar to vampires, and integral to maintaining their place in the city. They can hide in plain sight and work during the day as public faces, spies, servants, and Stewards charged with protecting humans.
 - **Human employees and allies.** Humans can work for or with the family without being thralls. The family gives them narrower duties and reserves the Steward's mandate and level of responsibility for its daywalkers.
@@ -34,7 +35,8 @@
 - **Control of daywalkers.** The family tries to keep tight control over daywalkers, whose daytime roles give them substantial autonomy. Daywalkers outside its control would likely be hunted if they tried to leave the family. A daywalker contradicting an earlier account with complete conviction could give the player a clue that the thrall is in effect.
 - **Blood supplies.** Give the Steward several ways to feed or keep a portable supply. Bottled or bagged blood can be carried in inventory. The player could package blood for later, buy it from certain human or vampire contacts, or get it through a robbery at a blood bank or hospital. A thrall could provide a recurring source, subject to the family's Blood Bond restrictions. Portable supplies give the player a way to manage hunger during a job or while traveling.
 - **Midgame safehouses.** The family may provide several safehouses around the city as midgame feeding stops. They could have thralls shared as feeding sources and humans who choose to be fed on because they enjoy the experience. The Steward may eventually earn permission to create a thrall of their own.
-- **Vampire powers.** The proposed set includes transforming into a bat, transforming into a wolf, and exerting supernatural influence over humans. The uses, limitations, costs, and unlock timing of each power remain open.
+- **Vampire powers.** The vampire power set also proposes a wolf transformation and supernatural influence over humans. Form limits, costs, and unlock timing remain open.
+- **Bat transformation tuning.** Start testing with about two seconds of startup. Upgrades might shorten the transformation and increase movement speed. Test whether an escape still needs a window against both close and ranged threats after upgrades.
 - **Daywalker feeding.** Daywalkers depend on humans for sustained nourishment. The family has a stake in protecting human life, and its more cynical members or leaders may see people as a resource. Feeding on other creatures can grant temporary abilities at a cost. Werewolf blood could boost strength and speed before a period of weakness and longer recovery. Long-term consequences are part of the concept, with their exact form open.
 - **Main story premise.** Night fog is reaching farther into the city than it used to. The fog has an underlying cause to establish, and the resulting creature encounters could drive the story.
 - **Sentient creatures.** Some dangerous sentient creatures may see humans as pests destroying their home. They may use the fog to act on existing grievances and seek revenge.
@@ -45,7 +47,7 @@
 - How the Steward might earn approval to create a Blood Bond, what follows an unauthorized bond, and who can change an imposed belief. Bond duration, its effect on memory, and what happens if a daywalker tries to leave remain open.
 - The source creature's identity, who knows how daywalkers are made, and how the family handles routine feeding.
 - Which blood sources are available early, how portable blood is stocked and used, how safehouse access works, and what consequences follow blood theft.
-- How far bat and wolf forms change traversal, what influence can do, and how each power draws on fullness.
+- What interrupts the bat's startup animation, how far wolf form changes traversal, what influence can do, and how each power draws on fullness.
 - The family's ties to the downtown rivals and the details of creature feeding and recovery.
 - Where the first unusual incursions occur and how sentient creatures figure into the story.
 - The Steward's personal motives, history with the family, and standing within it. How much of their past is authored, what the player can customize, and whether school training is fixed or chosen are open. The earlier character-creation approach is under reconsideration.

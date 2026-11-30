@@ -31,6 +31,7 @@
 - **Vampire family.** A small family draws influence from its relationships in the city. It may be the city's only organized vampire gang. Most vampires may regard daywalkers as abnormal and question whether they count as true vampires, even as vampire society relies on their work.
 - **Daywalker origin.** A newly turned vampire becomes a daywalker by consuming blood from a rare creature whose nature is the opposite of a vampire's. The family guards a living population, has gathered as many specimens as it could find, and tries to breed them in captivity. They reproduce infrequently. The creature is small enough that creating one daywalker generally costs one creature's life. The family may use an inherited-trait story to conceal the process and protect the source.
 - **Control of daywalkers.** The family tries to keep tight control over daywalkers, whose daytime roles give them substantial autonomy. Daywalkers outside its control would likely be hunted if they tried to leave the family. A daywalker contradicting an earlier account with complete conviction could give the player a clue that the thrall is in effect.
+- **Blood supplies.** Give the Steward several ways to feed or keep a portable supply. Bottled or bagged blood can be carried in inventory. The player could package blood for later, buy it from certain human or vampire contacts, or get it through a robbery at a blood bank or hospital. A thrall could provide a recurring source, subject to the family's Blood Bond restrictions. Portable supplies give the player a way to manage hunger during a job or while traveling.
 - **Daywalker feeding.** Daywalkers depend on humans for sustained nourishment. The family has a stake in protecting human life, and its more cynical members or leaders may see people as a resource. Feeding on other creatures can grant temporary abilities at a cost. Werewolf blood could boost strength and speed before a period of weakness and longer recovery. Long-term consequences are part of the concept, with their exact form open.
 - **Main story premise.** Night fog is reaching farther into the city than it used to. The fog has an underlying cause to establish, and the resulting creature encounters could drive the story.
 - **Sentient creatures.** Some dangerous sentient creatures may see humans as pests destroying their home. They may use the fog to act on existing grievances and seek revenge.
@@ -38,8 +39,9 @@
 ## Open
 
 - How district gangs relate to the two downtown rivals, where local government has room to act, and how gangs exploit the supernatural.
-- Who can create a Blood Bond with the family's approval, what follows an unauthorized bond, and who can change an imposed belief. Bond duration, its effect on memory, and what happens if a daywalker tries to leave remain open.
+- Whether the Steward can create a Blood Bond with the family's approval, what follows an unauthorized bond, and who can change an imposed belief. Bond duration, its effect on memory, and what happens if a daywalker tries to leave remain open.
 - The source creature's identity, who knows how daywalkers are made, and how the family handles routine feeding.
+- Which blood sources are available early, how portable blood is stocked and used, and what consequences follow blood theft.
 - The family's ties to the downtown rivals and the details of creature feeding and recovery.
 - Where the first unusual incursions occur and how sentient creatures figure into the story.
 - The Steward's personal motives, history with the family, and standing within it. How much of their past is authored, what the player can customize, and whether school training is fixed or chosen are open. The earlier character-creation approach is under reconsideration.

@@ -24,7 +24,7 @@
 
 ## Provisional
 
-- **Fullness bands.** Use a broad satiated range of roughly 30%–80% fullness as a starting point. The proposed curve uses ordinary stats through that range, progressively worse hunger effects below it, and well-fed bonuses above it.
+- **Fullness bands.** Use a broad satiated range of roughly 30%–70% fullness as a starting point. The proposed curve uses ordinary stats through that range, progressively worse hunger effects below it, and well-fed bonuses above it.
 - **Map geography.** A river and port on one side of the city, forest on the opposite side, and swamps south of the forest where they meet coastal lowlands. Rural country lies to the north. The exact river route and northern terrain are open.
 - **City power and gangs.** Local government holds significant power but faces pressure from two rival gangs based in the city center. Most major areas have at least one gang, with the forest as a possible exception. Gang activity is strong, and many gangs look for ways to exploit creatures and the supernatural to gain power.
 - **Vampire family.** A small family draws influence from its relationships in the city. It may be the city's only organized vampire gang. Most vampires may regard daywalkers as abnormal and question whether they count as true vampires, even as vampire society relies on their work.

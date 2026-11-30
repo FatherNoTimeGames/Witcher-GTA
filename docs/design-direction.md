@@ -11,17 +11,20 @@
 - **Tutorials.** Explain shared rules once for related activities. Use recognizable map icons to help players find activities and short instructions at the point of play to explain each minigame's controls and objective.
 - **Stat growth.** Relevant actions during regular play and dedicated city training activities can both raise the same character stats. This gives players a way to improve through their usual playstyle and a way to practice a particular stat deliberately.
 - **Missions.** Mission decisions can branch. Compatible paths and objectives can overlap, preserving the player’s freedom to pursue several interests.
+- **Gang dealings.** What happens when a gang refuses a request depends on the situation and the groups involved.
 
 ## Provisional
 
 - **Map geography.** A river and port on one side of the city, forest on the opposite side, and swamps south of the forest where they meet coastal lowlands. Rural country lies to the north. The exact river route and northern terrain are open.
 - **City power and gangs.** Local government holds significant power but faces pressure from two rival gangs based in the city center. Most major areas have at least one gang, with the forest as a possible exception. Gang activity is strong, and many gangs look for ways to exploit creatures and the supernatural to gain power.
+- **Daywalker family.** A type of vampire can hide in plain sight among the city's people and belongs to what may be the city's only vampire gang. Daywalkers depend on humans for sustained nourishment. The family has a stake in protecting human life, and its more cynical members or leaders may see people as a resource. Feeding on other creatures can grant temporary abilities at a cost. Werewolf blood could boost strength and speed before a period of weakness and longer recovery. Long-term consequences are part of the concept, with their exact form open.
 - **Main story premise.** Night fog is reaching farther into the city than it used to. The fog has an underlying cause to establish, and the resulting creature encounters could drive the story.
 - **Sentient creatures.** Some dangerous sentient creatures may see humans as pests destroying their home. They may use the fog to act on existing grievances and seek revenge.
 
 ## Open
 
 - How district gangs relate to the two downtown rivals, where local government has room to act, and how gangs exploit the supernatural.
+- Who knows about daywalkers, whether their family is a downtown rival or another kind of faction, what the protagonist’s relationship to it is, and how creature feeding and recovery work.
 - Where the first unusual incursions occur and how sentient creatures figure into the story.
 - How much of the protagonist’s identity and past are authored, what the player can customize, and whether school training is fixed or chosen. The earlier character-creation approach is under reconsideration.
 - Where the guided sequence hands off to free roam, which systems the first case introduces, and whether access to any core activities needs to follow that handoff.

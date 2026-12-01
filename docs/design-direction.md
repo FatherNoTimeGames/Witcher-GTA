@@ -29,6 +29,7 @@
 
 ## Provisional
 
+- **Camera perspective.** Aim for switchable third-person and first-person views. Establish on-foot movement, interaction, and melee in third person first. Add a rough first-person view early and check those same actions before polishing camera-specific animations. Both views should use shared movement, targeting, and interaction rules. Use a short section of the opening, from a doorstep interaction to the knife encounter, to test whether both views support the same gameplay comfortably.
 - **Fullness bands.** Use a broad satiated range of roughly 30%–70% fullness as a starting point. The proposed curve uses ordinary stats through that range, progressively worse hunger effects below it, and well-fed bonuses above it.
 - **Hunger pacing playtest.** Can exertion and regeneration make demanding outings cost more fullness while ordinary play stays comfortably in step with the day/night cycle? Compare elapsed time alone with elapsed time plus exertion and regeneration costs. Play an ordinary daytime route of a delivery, an errand, and free roam, then a hunt-heavy route with exertion and recovery. Repeat each route with matched starting fullness, time of day, and clock speed across the two versions. Track the time of day when players leave the satiated range and choose to feed, whether they interrupt jobs, and whether they use several blood portions in quick succession to stay satiated. Keep the added costs if the hunt can bring on hunger earlier and ordinary play usually reaches a natural stopping point near dusk with few interruptions. Use the observed pace of ordinary play to tune the day/night cycle and hunger together.
 - **Map geography.** A river and port on one side of the city, forest on the opposite side, and swamps south of the forest where they meet coastal lowlands. Rural country lies to the north. The exact river route and northern terrain are open.
@@ -47,6 +48,7 @@
 
 ## Open
 
+- How the on-foot camera relates to character movement and aiming, and how camera options work in vehicles and transformed forms.
 - How district gangs relate to the two downtown rivals, where local government has room to act, and how gangs exploit the supernatural.
 - How the Steward might earn approval to create a Blood Bond, what follows an unauthorized bond, and who can change an imposed belief. Bond duration, its effect on memory, and what happens if a daywalker tries to leave remain open.
 - The source creature's identity, who knows how daywalkers are made, and how the family handles routine feeding.

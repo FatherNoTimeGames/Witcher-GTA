@@ -7,6 +7,7 @@
 - **Creatures and the city.** People think and talk about dangerous or markedly alien creatures as wildlife. More urbanized areas have fewer encounters, especially with large creatures. Smaller wildlife is more plausible near the edge of town, and large creatures are more likely in their outer habitats. A large creature in the city center is a major incident. Past development displaced creatures from their habitats. The fog offers cover for creatures that venture into built-up areas. They act on their usual instincts or motives.
 - **Sandbox.** The player explores a modern open world in single-player. *GTA Online* is a reference for the freedom to choose what to do and when.
 - **Protagonist and story.** The game follows one central playable protagonist and one main story, using *The Witcher 3* as a structural reference. Main-story missions often introduce mechanics through their objectives, so players can learn systems in context and use them in free roam.
+- **On-foot movement.** Move relative to the camera, with a light jog as the default. Walking and sprinting each have their own toggle. In ordinary movement, the Steward faces the direction of travel while the camera can look elsewhere. Drawing a melee weapon or aiming switches them to face with the camera, so they can strafe or backpedal while staying oriented toward what they are looking at.
 - **The Steward.** Only daywalkers can be Stewards. The protagonist is an already trained daywalker newly appointed as a Steward. They take on work for the vampire family with discretion over how to do it. Stewards blend into human society and are specially trained to understand and deal with the supernatural. Their mandate is to keep humans safe, which protects the family's food source. Admirers and some envious vampires reduce the job to monster hunting. Vampires hostile to the family may dismiss Stewards as its thugs, dogs, or servants.
 - **Opening.** The [opening mission](opening.md) uses a short, guided delivery to introduce ordinary city work and a surprise supernatural encounter before handing off to free roam. The city and its core activities open up quickly so players can use the map to decide what to do next. Map icons indicate jobs, stores, businesses, and property available for purchase.
 - **Human and rat feeding.** Human blood consistently tastes good and reliably satisfies hunger. A rat provides less sustenance and may make a vampire sick immediately or later. Other vampires frown on feeding on rats. The [opening mission](opening.md) introduces the two sources through a required choice.
@@ -48,7 +49,7 @@
 
 ## Open
 
-- How the on-foot camera relates to character movement and aiming, and how camera options work in vehicles and transformed forms.
+- On-foot gait speeds, how the toggles interact and reset, and how camera options work in vehicles and transformed forms.
 - How district gangs relate to the two downtown rivals, where local government has room to act, and how gangs exploit the supernatural.
 - How the Steward might earn approval to create a Blood Bond, what follows an unauthorized bond, and who can change an imposed belief. Bond duration, its effect on memory, and what happens if a daywalker tries to leave remain open.
 - The source creature's identity, who knows how daywalkers are made, and how the family handles routine feeding.
